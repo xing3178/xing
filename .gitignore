@@ -1,0 +1,14 @@
+* Unreal Engine project files
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.suo
+*.pdb
+.vs/
+
+# Browser prototype
+node_modules/
+dist/
